@@ -1,0 +1,13 @@
+{
+  "exact_matches": {
+    "bonjour": "Bonjour ! Comment puis-je vous aider ?",
+    "salut": "Salut ! Ça va ?",
+    "qui es-tu": "Je suis un Chatbot intelligent développé en Ruby.",
+    "au revoir": "Au revoir et à bientôt !",
+    "test": "succès"
+  },
+  "keywords": {
+    "météo": "Je ne peux pas encore consulter la météo pour de vrai, mais il fait toujours beau dans mon programme !",
+    "nom": "Mon nom est RubyBot."
+  }
+}
