@@ -1,7 +1,7 @@
 require_relative 'gui'
 
 begin
-  puts "Démarrage du Chatbot GUI..."
+  puts "Démarrage du Chatbot GUI......."
   app = ChatbotGUI.new
   app.run
 rescue LoadError => e
